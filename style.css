@@ -1,0 +1,107 @@
+/* 1. Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fffaf0; /* ہلکا سا کریمی رنگ جو کھانے کی ویب سائٹ پر جچتا ہے */
+    color: #444;
+    line-height: 1.8;
+    padding: 20px;
+}
+
+/* 2. Heading Styles */
+h1 {
+    color: #d35400; /* گہرا نارنجی رنگ (Food Color) */
+    margin: 30px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #2c3e50;
+    border-left: 5px solid #d35400;
+    padding-left: 15px;
+    margin: 25px 0 15px;
+    background: #fdf2e9;
+}
+
+/* 3. Image Styling */
+img {
+    border-radius: 15px;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    margin: 10px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+img:hover {
+    transform: scale(1.1) rotate(2deg);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* 4. Video Styling */
+video {
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 20px;
+    margin: 30px 0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border: 5px solid #fff;
+}
+
+/* 5. Lists (Ingredients & Method) Styling */
+ul, ol {
+    background: #fff;
+    padding: 25px 50px;
+    border-radius: 15px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    margin: 20px 0;
+}
+
+li {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+li::marker {
+    color: #d35400;
+    font-weight: bold;
+}
+
+/* 6. Section Separators (HR) */
+hr {
+    border: 0;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, #d35400, transparent);
+    margin: 50px 0;
+}
+
+/* 7. Blockquote Styling */
+blockquote {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #555;
+    background: #fff;
+    padding: 20px;
+    border-right: 10px solid #d35400;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* 8. Footer (Made by Nasir) */
+footer, .made-by {
+    background: #2c3e50;
+    color: white !important;
+    padding: 40px;
+    border-radius: 20px;
+    margin-top: 60px;
+}
+
+h1[align="center"] {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
